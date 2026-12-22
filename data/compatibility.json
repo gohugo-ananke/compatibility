@@ -1,14 +1,1127 @@
 {
   "schemaVersion": 1,
   "snapshot": {
-    "discoveredAt": "2026-11-21T05:04:14.090Z",
-    "latestStableHugo": "v0.170.1",
+    "discoveredAt": "2026-12-22T10:49:27.383Z",
+    "latestStableHugo": "v0.172.4",
     "platform": "linux/amd64",
     "profiles": [
       "baseline",
       "historical-example"
     ],
     "releases": [
+      {
+        "tag": "v2.25.0",
+        "commit": "bb7b8ec7c3c6e7cf334337a9551278d15e6c2b44",
+        "releasedAt": "2026-12-22T10:40:05Z",
+        "declaredHugoMinimum": "0.160.0",
+        "requirements": [
+          "config/_default/module.toml@bb7b8ec7c3c6e7cf334337a9551278d15e6c2b44",
+          "theme.toml@bb7b8ec7c3c6e7cf334337a9551278d15e6c2b44",
+          "go.mod@bb7b8ec7c3c6e7cf334337a9551278d15e6c2b44",
+          "https://github.com/gohugo-ananke/ananke/releases/tag/v2.25.0"
+        ],
+        "extendedDeclared": null,
+        "historicalExample": false,
+        "shippedFixture": true,
+        "outcomes": [
+          {
+            "edition": "standard",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.172.4",
+                "latestTested": true
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.172.4",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 28,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 0,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "PASS_WITH_WARNINGS",
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "PASS_WITH_WARNINGS",
+              "v0.171.1": "PASS_WITH_WARNINGS",
+              "v0.171.2": "PASS_WITH_WARNINGS",
+              "v0.172.0": "PASS_WITH_WARNINGS",
+              "v0.172.1": "PASS_WITH_WARNINGS",
+              "v0.172.2": "PASS_WITH_WARNINGS",
+              "v0.172.3": "PASS_WITH_WARNINGS",
+              "v0.172.4": "PASS_WITH_WARNINGS"
+            },
+            "evidence": {
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          },
+          {
+            "edition": "extended",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.169.0",
+                "latestTested": false
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.169.0",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 18,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 10,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "NOT_APPLICABLE",
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_APPLICABLE",
+              "v0.171.1": "NOT_APPLICABLE",
+              "v0.171.2": "NOT_APPLICABLE",
+              "v0.172.0": "NOT_APPLICABLE",
+              "v0.172.1": "NOT_APPLICABLE",
+              "v0.172.2": "NOT_APPLICABLE",
+              "v0.172.3": "NOT_APPLICABLE",
+              "v0.172.4": "NOT_APPLICABLE"
+            },
+            "evidence": {
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "v2.24.1",
+        "commit": "0cf3ff98ad4cd4307cb8e073fea1f134bf092a08",
+        "releasedAt": "2026-12-22T08:38:33Z",
+        "declaredHugoMinimum": "0.160.0",
+        "requirements": [
+          "config/_default/module.toml@0cf3ff98ad4cd4307cb8e073fea1f134bf092a08",
+          "theme.toml@0cf3ff98ad4cd4307cb8e073fea1f134bf092a08",
+          "go.mod@0cf3ff98ad4cd4307cb8e073fea1f134bf092a08",
+          "https://github.com/gohugo-ananke/ananke/releases/tag/v2.24.1"
+        ],
+        "extendedDeclared": null,
+        "historicalExample": false,
+        "shippedFixture": true,
+        "outcomes": [
+          {
+            "edition": "standard",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.172.4",
+                "latestTested": true
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.172.4",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 28,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 0,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "PASS_WITH_WARNINGS",
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "PASS_WITH_WARNINGS",
+              "v0.171.1": "PASS_WITH_WARNINGS",
+              "v0.171.2": "PASS_WITH_WARNINGS",
+              "v0.172.0": "PASS_WITH_WARNINGS",
+              "v0.172.1": "PASS_WITH_WARNINGS",
+              "v0.172.2": "PASS_WITH_WARNINGS",
+              "v0.172.3": "PASS_WITH_WARNINGS",
+              "v0.172.4": "PASS_WITH_WARNINGS"
+            },
+            "evidence": {
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          },
+          {
+            "edition": "extended",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.169.0",
+                "latestTested": false
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.169.0",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 18,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 10,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "NOT_APPLICABLE",
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_APPLICABLE",
+              "v0.171.1": "NOT_APPLICABLE",
+              "v0.171.2": "NOT_APPLICABLE",
+              "v0.172.0": "NOT_APPLICABLE",
+              "v0.172.1": "NOT_APPLICABLE",
+              "v0.172.2": "NOT_APPLICABLE",
+              "v0.172.3": "NOT_APPLICABLE",
+              "v0.172.4": "NOT_APPLICABLE"
+            },
+            "evidence": {
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "v2.24.0",
+        "commit": "a5dd99a3bcad1a07215bf4741d32f875e69d523e",
+        "releasedAt": "2026-12-18T11:02:43Z",
+        "declaredHugoMinimum": "0.160.0",
+        "requirements": [
+          "config/_default/module.toml@a5dd99a3bcad1a07215bf4741d32f875e69d523e",
+          "theme.toml@a5dd99a3bcad1a07215bf4741d32f875e69d523e",
+          "go.mod@a5dd99a3bcad1a07215bf4741d32f875e69d523e",
+          "https://github.com/gohugo-ananke/ananke/releases/tag/v2.24.0"
+        ],
+        "extendedDeclared": null,
+        "historicalExample": false,
+        "shippedFixture": true,
+        "outcomes": [
+          {
+            "edition": "standard",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.172.4",
+                "latestTested": true
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.172.4",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 28,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 0,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "PASS_WITH_WARNINGS",
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "PASS_WITH_WARNINGS",
+              "v0.171.1": "PASS_WITH_WARNINGS",
+              "v0.171.2": "PASS_WITH_WARNINGS",
+              "v0.172.0": "PASS_WITH_WARNINGS",
+              "v0.172.1": "PASS_WITH_WARNINGS",
+              "v0.172.2": "PASS_WITH_WARNINGS",
+              "v0.172.3": "PASS_WITH_WARNINGS",
+              "v0.172.4": "PASS_WITH_WARNINGS"
+            },
+            "evidence": {
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          },
+          {
+            "edition": "extended",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.158.0",
+                "maximum": "v0.169.0",
+                "latestTested": false
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.158.0",
+            "testedHugoMaximum": "v0.169.0",
+            "counts": {
+              "PASS": 2,
+              "PASS_WITH_WARNINGS": 18,
+              "FAIL": 1,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 10,
+              "NOT_TESTED": 90
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "FAIL",
+              "v0.158.0": "PASS_WITH_WARNINGS",
+              "v0.159.0": "PASS_WITH_WARNINGS",
+              "v0.159.1": "PASS_WITH_WARNINGS",
+              "v0.159.2": "PASS_WITH_WARNINGS",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS_WITH_WARNINGS",
+              "v0.161.1": "PASS_WITH_WARNINGS",
+              "v0.162.0": "PASS_WITH_WARNINGS",
+              "v0.162.1": "PASS_WITH_WARNINGS",
+              "v0.163.0": "PASS_WITH_WARNINGS",
+              "v0.163.1": "PASS_WITH_WARNINGS",
+              "v0.163.2": "PASS_WITH_WARNINGS",
+              "v0.163.3": "PASS_WITH_WARNINGS",
+              "v0.164.0": "PASS_WITH_WARNINGS",
+              "v0.165.0": "PASS_WITH_WARNINGS",
+              "v0.166.0": "PASS_WITH_WARNINGS",
+              "v0.167.0": "PASS_WITH_WARNINGS",
+              "v0.168.0": "PASS_WITH_WARNINGS",
+              "v0.169.0": "PASS_WITH_WARNINGS",
+              "v0.170.0": "NOT_APPLICABLE",
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_APPLICABLE",
+              "v0.171.1": "NOT_APPLICABLE",
+              "v0.171.2": "NOT_APPLICABLE",
+              "v0.172.0": "NOT_APPLICABLE",
+              "v0.172.1": "NOT_APPLICABLE",
+              "v0.172.2": "NOT_APPLICABLE",
+              "v0.172.3": "NOT_APPLICABLE",
+              "v0.172.4": "NOT_APPLICABLE"
+            },
+            "evidence": {
+              "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.158.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.160.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.167.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.168.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.169.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.170.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.4": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.161.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.162.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.163.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.164.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.165.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.166.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.171.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+            }
+          }
+        ]
+      },
       {
         "tag": "v2.23.0",
         "commit": "2e4287f40e90494dea5724213f0fe1b90a206d7d",
@@ -40,7 +1153,7 @@
               {
                 "minimum": "v0.168.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -52,7 +1165,7 @@
               "FAIL": 1,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 0,
-              "NOT_TESTED": 103
+              "NOT_TESTED": 111
             },
             "versions": {
               "v0.128.0": "NOT_TESTED",
@@ -167,7 +1280,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.157.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
@@ -210,7 +1331,7 @@
               "FAIL": 1,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 2,
-              "NOT_TESTED": 103
+              "NOT_TESTED": 111
             },
             "versions": {
               "v0.128.0": "NOT_TESTED",
@@ -325,7 +1446,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.157.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
@@ -363,7 +1492,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -375,7 +1504,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -490,7 +1619,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -626,7 +1763,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -741,7 +1878,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -882,7 +2027,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -894,7 +2039,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -1009,7 +2154,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -1145,7 +2298,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -1260,7 +2413,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -1401,7 +2562,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -1413,7 +2574,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -1528,7 +2689,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -1664,7 +2833,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -1779,7 +2948,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -1920,7 +3097,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -1932,7 +3109,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -2047,7 +3224,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2183,7 +3368,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -2298,7 +3483,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2439,7 +3632,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -2451,7 +3644,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -2566,7 +3759,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2702,7 +3903,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -2817,7 +4018,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2958,7 +4167,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -2970,7 +4179,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -3085,7 +4294,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3221,7 +4438,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -3336,7 +4553,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3477,7 +4702,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -3489,7 +4714,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -3604,7 +4829,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3740,7 +4973,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -3855,7 +5088,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3996,7 +5237,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -4008,7 +5249,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -4123,7 +5364,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4259,7 +5508,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -4374,7 +5623,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4515,7 +5772,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -4527,7 +5784,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -4642,7 +5899,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4778,7 +6043,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -4893,7 +6158,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5034,7 +6307,7 @@
               {
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -5046,7 +6319,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -5161,7 +6434,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5297,7 +6578,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -5412,7 +6693,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5553,7 +6842,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -5565,7 +6854,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -5680,7 +6969,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5816,7 +7113,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -5931,7 +7228,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6072,7 +7377,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -6084,7 +7389,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -6199,7 +7504,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6335,7 +7648,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -6450,7 +7763,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6591,7 +7912,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -6603,7 +7924,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -6718,7 +8039,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6854,7 +8183,7 @@
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -6969,7 +8298,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7109,7 +8446,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -7121,7 +8458,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -7236,7 +8573,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7377,7 +8722,7 @@
               "FAIL": 0,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -7492,7 +8837,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7632,7 +8985,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -7644,7 +8997,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -7759,7 +9112,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7900,7 +9261,7 @@
               "FAIL": 0,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -8015,7 +9376,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8155,7 +9524,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -8167,7 +9536,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -8282,7 +9651,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8423,7 +9800,7 @@
               "FAIL": 0,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -8538,7 +9915,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8678,7 +10063,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -8690,7 +10075,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -8805,7 +10190,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8946,7 +10339,7 @@
               "FAIL": 0,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -9061,7 +10454,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9201,7 +10602,7 @@
               {
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
-                "latestTested": true
+                "latestTested": false
               }
             ],
             "maximumIsConfirmed": false,
@@ -9213,7 +10614,7 @@
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -9328,7 +10729,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "PASS_WITH_WARNINGS",
-              "v0.170.1": "PASS_WITH_WARNINGS"
+              "v0.170.1": "PASS_WITH_WARNINGS",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9469,7 +10878,7 @@
               "FAIL": 0,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -9584,7 +10993,15 @@
               "v0.168.0": "PASS_WITH_WARNINGS",
               "v0.169.0": "PASS_WITH_WARNINGS",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9730,7 +11147,7 @@
               "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "FAIL",
@@ -9845,7 +11262,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "FAIL",
-              "v0.170.1": "FAIL"
+              "v0.170.1": "FAIL",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9981,7 +11406,7 @@
               "FAIL": 94,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 3,
-              "NOT_TESTED": 0
+              "NOT_TESTED": 8
             },
             "versions": {
               "v0.128.0": "PASS",
@@ -10096,7 +11521,15 @@
               "v0.168.0": "FAIL",
               "v0.169.0": "FAIL",
               "v0.170.0": "NOT_APPLICABLE",
-              "v0.170.1": "NOT_APPLICABLE"
+              "v0.170.1": "NOT_APPLICABLE",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -11952,6 +13385,866 @@
           "edition": "extended",
           "sha256": "21a319bdf2de567168ab378cb486571e88456ba0bba47211586f1aa2bdc2424b",
           "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "3b1fb46a1c29c6add489571f67812b4f372ce6cedb48e0605f23a682bf93df57": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-22T10:48:50.907Z",
+      "completedAt": "2026-12-22T10:48:51.773Z",
+      "runnerRevision": "4a7352b1c4377395181f44dacd8b6a551d5e4dce0d7a4be494823f70861f8a7d",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "3b1fb46a1c29c6add489571f67812b4f372ce6cedb48e0605f23a682bf93df57",
+      "resultCount": 60,
+      "counts": {
+        "PASS": 4,
+        "PASS_WITH_WARNINGS": 20,
+        "FAIL": 2,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 34,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.0",
+      "binaries": [
+        {
+          "hugo": "v0.170.1",
+          "edition": "standard",
+          "sha256": "94cc3c468e7ed34b560fcb4c85eccc618f402cdbc4da606ecec54ef280bce3ef",
+          "versionOutput": "hugo v0.170.1-c8b03de9564cf846a3986e879727d638bb96ab33 linux/amd64 BuildDate=2026-11-17T16:38:13Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "extended",
+          "sha256": "2a9723b06ce824e03287600bd60fd9cb2e3384163b174b4857e8f1cec1dd42fd",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268+extended linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.170.0",
+          "edition": "standard",
+          "sha256": "ebe037fd9569fce4130e78d05289ccbda80c0383e10a237da5307ab6db46b2fe",
+          "versionOutput": "hugo v0.170.0-f7aa05f0f521611aa960b2da56e1870ea04f57b2 linux/amd64 BuildDate=2026-11-13T14:17:19Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "extended",
+          "sha256": "5053b76d56f82330e706293886ca6b60a683c79acd742552600fa547fe009eb5",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8+extended linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "extended",
+          "sha256": "55dd6aceb72b5fafaa260a22fbb99a8954f7f85f09068571b45422d1d2375d63",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd+extended linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "standard",
+          "sha256": "38b179a7101c695944d14b8021e5497a4c2491cf6a3fa16f383c46f1fc926d48",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6 linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "standard",
+          "sha256": "d4ba43b5aee52a24e0282a0ae78eadce076ac3d284b52bd28a436949c5b447ea",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "standard",
+          "sha256": "530e48fbe2bb805282a6530f1dd9653e941c40b1b8457a7c559d06a15ff6f1c3",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460 linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "standard",
+          "sha256": "82172c3c9bbc4e97a3bf58afdee0e0d3dab4f675f2f9b01256c255b4ef48fbd1",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "extended",
+          "sha256": "0a5480ff732be037081daae181cfd6015d8858513a24688ef075e3bbd02d7d06",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9+extended linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "standard",
+          "sha256": "3ebfec340a98caed7e211fd6fc064f177b744f9d61e12b60830e2b24a8f0006a",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6 linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "standard",
+          "sha256": "870c55474f2b8b11ef303112b90c4e6e1be7d7ce140e31b8e12785fe88513e03",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63 linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "extended",
+          "sha256": "8bfae845201cec7ce3e7df6009c972cbfe7c08ef7f54efe33b5380d746278dee",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4+extended linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "standard",
+          "sha256": "8969a3844019f6d322ec468758ade6effff45426c426dff3e14a945e92bed76f",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.0",
+          "edition": "standard",
+          "sha256": "1694133dfe01d7ad95aceec0d86d6da77b14725692097bdcf48c2a6579a085a8",
+          "versionOutput": "hugo v0.171.0-e665d9eef946c8e6cd67356efff6013a3bb750b7 linux/amd64 BuildDate=2026-11-30T14:21:35Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.4",
+          "edition": "standard",
+          "sha256": "7495cb5d5c260cf2d5e85037438011fa8494090ee943063cbadaa634666ffad6",
+          "versionOutput": "hugo v0.172.4-b4adbf220adc65d60aad30d633a4e1d5e525f4b2 linux/amd64 BuildDate=2026-12-18T14:37:21Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "extended",
+          "sha256": "21a319bdf2de567168ab378cb486571e88456ba0bba47211586f1aa2bdc2424b",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "extended",
+          "sha256": "e69f77b18b29e8f7cb95bb54a46e35fef6f5965df9c6458e4c861e02d1da0662",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6+extended linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "extended",
+          "sha256": "c5d86d3477ff72eba7b02ef371fabe5f70abaec2bcb0a456e3119ae6a1579303",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460+extended linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "extended",
+          "sha256": "899484b8d6b2681ddf0456f54706f950a79268339662dd0d7b46137a1718ee55",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad+extended linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "standard",
+          "sha256": "39334a850fc339e5014e7c58c729cd0ea56c88d290b5bbe7961e86809b8d4dbc",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9 linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "extended",
+          "sha256": "ba2ee8029f0f561c4578089d17fc202fb0a71056fabddb9d829bd90672cf121c",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "extended",
+          "sha256": "2a1daf7663d88ec53325f7ebd6e0ad49ae74987b720e0e7fcd3c93a41f65070a",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d+extended linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "standard",
+          "sha256": "8f6ddd98ff4a21a27b86530eb2e40d305673c26f72b1d57734ef68505cd28f89",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8 linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "standard",
+          "sha256": "90e361bba6a82c8cd20eb3bb45bc4f4e493ed2524b6bfe2d51983673afade886",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268 linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "standard",
+          "sha256": "1aed1dacfde1ea503225c2b191979ded57af32c02aabce03fb480b754a9b0b75",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4 linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "753a588c4d769ddf1a941aff8f1ea575193dc972804685a69f88766e2bbc13f0": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-22T10:48:50.907Z",
+      "completedAt": "2026-12-22T10:49:02.599Z",
+      "runnerRevision": "4a7352b1c4377395181f44dacd8b6a551d5e4dce0d7a4be494823f70861f8a7d",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "753a588c4d769ddf1a941aff8f1ea575193dc972804685a69f88766e2bbc13f0",
+      "resultCount": 76,
+      "counts": {
+        "PASS": 8,
+        "PASS_WITH_WARNINGS": 23,
+        "FAIL": 2,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 43,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.0",
+      "binaries": [
+        {
+          "hugo": "v0.170.1",
+          "edition": "standard",
+          "sha256": "94cc3c468e7ed34b560fcb4c85eccc618f402cdbc4da606ecec54ef280bce3ef",
+          "versionOutput": "hugo v0.170.1-c8b03de9564cf846a3986e879727d638bb96ab33 linux/amd64 BuildDate=2026-11-17T16:38:13Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "standard",
+          "sha256": "38b179a7101c695944d14b8021e5497a4c2491cf6a3fa16f383c46f1fc926d48",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6 linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "extended",
+          "sha256": "2a9723b06ce824e03287600bd60fd9cb2e3384163b174b4857e8f1cec1dd42fd",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268+extended linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "extended",
+          "sha256": "c5d86d3477ff72eba7b02ef371fabe5f70abaec2bcb0a456e3119ae6a1579303",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460+extended linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.170.0",
+          "edition": "standard",
+          "sha256": "ebe037fd9569fce4130e78d05289ccbda80c0383e10a237da5307ab6db46b2fe",
+          "versionOutput": "hugo v0.170.0-f7aa05f0f521611aa960b2da56e1870ea04f57b2 linux/amd64 BuildDate=2026-11-13T14:17:19Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "extended",
+          "sha256": "5053b76d56f82330e706293886ca6b60a683c79acd742552600fa547fe009eb5",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8+extended linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "standard",
+          "sha256": "8969a3844019f6d322ec468758ade6effff45426c426dff3e14a945e92bed76f",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "extended",
+          "sha256": "55dd6aceb72b5fafaa260a22fbb99a8954f7f85f09068571b45422d1d2375d63",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd+extended linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "extended",
+          "sha256": "21a319bdf2de567168ab378cb486571e88456ba0bba47211586f1aa2bdc2424b",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "standard",
+          "sha256": "d4ba43b5aee52a24e0282a0ae78eadce076ac3d284b52bd28a436949c5b447ea",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "standard",
+          "sha256": "530e48fbe2bb805282a6530f1dd9653e941c40b1b8457a7c559d06a15ff6f1c3",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460 linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "standard",
+          "sha256": "82172c3c9bbc4e97a3bf58afdee0e0d3dab4f675f2f9b01256c255b4ef48fbd1",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "extended",
+          "sha256": "0a5480ff732be037081daae181cfd6015d8858513a24688ef075e3bbd02d7d06",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9+extended linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "standard",
+          "sha256": "3ebfec340a98caed7e211fd6fc064f177b744f9d61e12b60830e2b24a8f0006a",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6 linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "standard",
+          "sha256": "870c55474f2b8b11ef303112b90c4e6e1be7d7ce140e31b8e12785fe88513e03",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63 linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "extended",
+          "sha256": "8bfae845201cec7ce3e7df6009c972cbfe7c08ef7f54efe33b5380d746278dee",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4+extended linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.0",
+          "edition": "standard",
+          "sha256": "1694133dfe01d7ad95aceec0d86d6da77b14725692097bdcf48c2a6579a085a8",
+          "versionOutput": "hugo v0.171.0-e665d9eef946c8e6cd67356efff6013a3bb750b7 linux/amd64 BuildDate=2026-11-30T14:21:35Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.4",
+          "edition": "standard",
+          "sha256": "7495cb5d5c260cf2d5e85037438011fa8494090ee943063cbadaa634666ffad6",
+          "versionOutput": "hugo v0.172.4-b4adbf220adc65d60aad30d633a4e1d5e525f4b2 linux/amd64 BuildDate=2026-12-18T14:37:21Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "extended",
+          "sha256": "899484b8d6b2681ddf0456f54706f950a79268339662dd0d7b46137a1718ee55",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad+extended linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "extended",
+          "sha256": "e69f77b18b29e8f7cb95bb54a46e35fef6f5965df9c6458e4c861e02d1da0662",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6+extended linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "standard",
+          "sha256": "39334a850fc339e5014e7c58c729cd0ea56c88d290b5bbe7961e86809b8d4dbc",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9 linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "extended",
+          "sha256": "ba2ee8029f0f561c4578089d17fc202fb0a71056fabddb9d829bd90672cf121c",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "extended",
+          "sha256": "2a1daf7663d88ec53325f7ebd6e0ad49ae74987b720e0e7fcd3c93a41f65070a",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d+extended linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "standard",
+          "sha256": "8f6ddd98ff4a21a27b86530eb2e40d305673c26f72b1d57734ef68505cd28f89",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8 linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "standard",
+          "sha256": "90e361bba6a82c8cd20eb3bb45bc4f4e493ed2524b6bfe2d51983673afade886",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268 linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "standard",
+          "sha256": "1aed1dacfde1ea503225c2b191979ded57af32c02aabce03fb480b754a9b0b75",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4 linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "68cfd60262a71c6b9c96aa805c01c8f4ebe161077b8b5a67bc4f5fffdcdb0451": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-22T10:48:50.907Z",
+      "completedAt": "2026-12-22T10:49:13.997Z",
+      "runnerRevision": "4a7352b1c4377395181f44dacd8b6a551d5e4dce0d7a4be494823f70861f8a7d",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "68cfd60262a71c6b9c96aa805c01c8f4ebe161077b8b5a67bc4f5fffdcdb0451",
+      "resultCount": 92,
+      "counts": {
+        "PASS": 12,
+        "PASS_WITH_WARNINGS": 26,
+        "FAIL": 2,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 52,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.0",
+      "binaries": [
+        {
+          "hugo": "v0.170.1",
+          "edition": "standard",
+          "sha256": "94cc3c468e7ed34b560fcb4c85eccc618f402cdbc4da606ecec54ef280bce3ef",
+          "versionOutput": "hugo v0.170.1-c8b03de9564cf846a3986e879727d638bb96ab33 linux/amd64 BuildDate=2026-11-17T16:38:13Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "standard",
+          "sha256": "8969a3844019f6d322ec468758ade6effff45426c426dff3e14a945e92bed76f",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "standard",
+          "sha256": "38b179a7101c695944d14b8021e5497a4c2491cf6a3fa16f383c46f1fc926d48",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6 linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "extended",
+          "sha256": "2a9723b06ce824e03287600bd60fd9cb2e3384163b174b4857e8f1cec1dd42fd",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268+extended linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "extended",
+          "sha256": "c5d86d3477ff72eba7b02ef371fabe5f70abaec2bcb0a456e3119ae6a1579303",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460+extended linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.170.0",
+          "edition": "standard",
+          "sha256": "ebe037fd9569fce4130e78d05289ccbda80c0383e10a237da5307ab6db46b2fe",
+          "versionOutput": "hugo v0.170.0-f7aa05f0f521611aa960b2da56e1870ea04f57b2 linux/amd64 BuildDate=2026-11-13T14:17:19Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "extended",
+          "sha256": "5053b76d56f82330e706293886ca6b60a683c79acd742552600fa547fe009eb5",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8+extended linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "extended",
+          "sha256": "21a319bdf2de567168ab378cb486571e88456ba0bba47211586f1aa2bdc2424b",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.4",
+          "edition": "standard",
+          "sha256": "7495cb5d5c260cf2d5e85037438011fa8494090ee943063cbadaa634666ffad6",
+          "versionOutput": "hugo v0.172.4-b4adbf220adc65d60aad30d633a4e1d5e525f4b2 linux/amd64 BuildDate=2026-12-18T14:37:21Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "extended",
+          "sha256": "55dd6aceb72b5fafaa260a22fbb99a8954f7f85f09068571b45422d1d2375d63",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd+extended linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "standard",
+          "sha256": "d4ba43b5aee52a24e0282a0ae78eadce076ac3d284b52bd28a436949c5b447ea",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "standard",
+          "sha256": "530e48fbe2bb805282a6530f1dd9653e941c40b1b8457a7c559d06a15ff6f1c3",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460 linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "extended",
+          "sha256": "899484b8d6b2681ddf0456f54706f950a79268339662dd0d7b46137a1718ee55",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad+extended linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "standard",
+          "sha256": "82172c3c9bbc4e97a3bf58afdee0e0d3dab4f675f2f9b01256c255b4ef48fbd1",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "extended",
+          "sha256": "0a5480ff732be037081daae181cfd6015d8858513a24688ef075e3bbd02d7d06",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9+extended linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "standard",
+          "sha256": "3ebfec340a98caed7e211fd6fc064f177b744f9d61e12b60830e2b24a8f0006a",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6 linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "standard",
+          "sha256": "870c55474f2b8b11ef303112b90c4e6e1be7d7ce140e31b8e12785fe88513e03",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63 linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "extended",
+          "sha256": "8bfae845201cec7ce3e7df6009c972cbfe7c08ef7f54efe33b5380d746278dee",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4+extended linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.0",
+          "edition": "standard",
+          "sha256": "1694133dfe01d7ad95aceec0d86d6da77b14725692097bdcf48c2a6579a085a8",
+          "versionOutput": "hugo v0.171.0-e665d9eef946c8e6cd67356efff6013a3bb750b7 linux/amd64 BuildDate=2026-11-30T14:21:35Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "extended",
+          "sha256": "e69f77b18b29e8f7cb95bb54a46e35fef6f5965df9c6458e4c861e02d1da0662",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6+extended linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "standard",
+          "sha256": "39334a850fc339e5014e7c58c729cd0ea56c88d290b5bbe7961e86809b8d4dbc",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9 linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "extended",
+          "sha256": "ba2ee8029f0f561c4578089d17fc202fb0a71056fabddb9d829bd90672cf121c",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "extended",
+          "sha256": "2a1daf7663d88ec53325f7ebd6e0ad49ae74987b720e0e7fcd3c93a41f65070a",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d+extended linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "standard",
+          "sha256": "8f6ddd98ff4a21a27b86530eb2e40d305673c26f72b1d57734ef68505cd28f89",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8 linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "standard",
+          "sha256": "90e361bba6a82c8cd20eb3bb45bc4f4e493ed2524b6bfe2d51983673afade886",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268 linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "standard",
+          "sha256": "1aed1dacfde1ea503225c2b191979ded57af32c02aabce03fb480b754a9b0b75",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4 linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-22T10:48:50.907Z",
+      "completedAt": "2026-12-22T10:49:57.769Z",
+      "runnerRevision": "4a7352b1c4377395181f44dacd8b6a551d5e4dce0d7a4be494823f70861f8a7d",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+      "resultCount": 372,
+      "counts": {
+        "PASS": 12,
+        "PASS_WITH_WARNINGS": 138,
+        "FAIL": 6,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 216,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.0",
+      "binaries": [
+        {
+          "hugo": "v0.172.1",
+          "edition": "standard",
+          "sha256": "b19f3b59957edfb2b873c5acfba5f2cf3de0d013357459be36a9049ded2e2022",
+          "versionOutput": "hugo v0.172.1-77f0acdca6d0c446357e00272b8ab1c89b5e1e09 linux/amd64 BuildDate=2026-12-11T15:33:54Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.166.0",
+          "edition": "extended",
+          "sha256": "1a66210d0901c7e661531a4704961c78cc49eea62375b6970219a8099db107f4",
+          "versionOutput": "hugo v0.166.0-78400b4de8adc99273d3e674ed6c4d14c3bdf669+extended linux/amd64 BuildDate=2026-09-09T14:45:02Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.1",
+          "edition": "standard",
+          "sha256": "5dd8227d855cbf8d744b393c23db760aa138cce00823a622964e1aa0ed13e2db",
+          "versionOutput": "hugo v0.163.1-2a4fd58818ffdf45bbb2a97ab119bb4c46cd93f0 linux/amd64 BuildDate=2026-06-11T15:34:40Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.170.1",
+          "edition": "standard",
+          "sha256": "94cc3c468e7ed34b560fcb4c85eccc618f402cdbc4da606ecec54ef280bce3ef",
+          "versionOutput": "hugo v0.170.1-c8b03de9564cf846a3986e879727d638bb96ab33 linux/amd64 BuildDate=2026-11-17T16:38:13Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.3",
+          "edition": "standard",
+          "sha256": "9c876806f17bbe6f255b0845a6fa697e66e35515ffab478f00499b13b7e590f5",
+          "versionOutput": "hugo v0.163.3-4d22555aebf458d5d150500c9ac4bee5b24cf0d3 linux/amd64 BuildDate=2026-06-18T16:18:24Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.166.0",
+          "edition": "standard",
+          "sha256": "4c971fc7752f8bd85c8db57081935d0566720de123d00209c0059ae61c1cb6c1",
+          "versionOutput": "hugo v0.166.0-78400b4de8adc99273d3e674ed6c4d14c3bdf669 linux/amd64 BuildDate=2026-09-09T14:45:02Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "standard",
+          "sha256": "90e361bba6a82c8cd20eb3bb45bc4f4e493ed2524b6bfe2d51983673afade886",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268 linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.164.0",
+          "edition": "extended",
+          "sha256": "121847728886057e53cd093fcb99554a8437708663677a05b2a0119ff4bf1f4c",
+          "versionOutput": "hugo v0.164.0-ce2470e7012b5ab5fc4e10ebe4027e9f8d9e00dc+extended linux/amd64 BuildDate=2026-07-06T16:39:30Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.0",
+          "edition": "standard",
+          "sha256": "1694133dfe01d7ad95aceec0d86d6da77b14725692097bdcf48c2a6579a085a8",
+          "versionOutput": "hugo v0.171.0-e665d9eef946c8e6cd67356efff6013a3bb750b7 linux/amd64 BuildDate=2026-11-30T14:21:35Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.1",
+          "edition": "extended",
+          "sha256": "c50474410d63d60e6addd259d4310eac4bc67ed16248c69017c68cc0280ed5f9",
+          "versionOutput": "hugo v0.162.1-bba860e3eda3091efe8c6d1a96bc49a29ad2d5f6+extended linux/amd64 BuildDate=2026-05-28T17:40:44Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.1",
+          "edition": "extended",
+          "sha256": "f7fa355c3a3669ffa3a039f798d63bc50956c80f7f0003f2708523d41ecbd74f",
+          "versionOutput": "hugo v0.161.1-ea8f66a7ce988664dcc84c052fc96757042e2e4a+extended linux/amd64 BuildDate=2026-04-29T13:56:01Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "standard",
+          "sha256": "8969a3844019f6d322ec468758ade6effff45426c426dff3e14a945e92bed76f",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.165.0",
+          "edition": "extended",
+          "sha256": "f9821f943562344b853f89d64b985c81acd1441103038f2a65e1c37ee0e2c04f",
+          "versionOutput": "hugo v0.165.0-76a5e1880ab46688155b02e99bab9be2a6134492+extended linux/amd64 BuildDate=2026-08-12T14:26:28Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "standard",
+          "sha256": "38b179a7101c695944d14b8021e5497a4c2491cf6a3fa16f383c46f1fc926d48",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6 linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.2",
+          "edition": "standard",
+          "sha256": "56fb9538da385cb488aca1bce2e0fb18a8f501a33de9789cf97fbe8c866b20ca",
+          "versionOutput": "hugo v0.172.2-59a415c0330e00599ad45e4a4ae84a170a651a41 linux/amd64 BuildDate=2026-12-12T16:23:51Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.1",
+          "edition": "extended",
+          "sha256": "2a9723b06ce824e03287600bd60fd9cb2e3384163b174b4857e8f1cec1dd42fd",
+          "versionOutput": "hugo v0.159.1-86c7d3afacab79dc53325602d77ef884b7570268+extended linux/amd64 BuildDate=2026-03-26T09:54:15Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "standard",
+          "sha256": "d4ba43b5aee52a24e0282a0ae78eadce076ac3d284b52bd28a436949c5b447ea",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "extended",
+          "sha256": "c5d86d3477ff72eba7b02ef371fabe5f70abaec2bcb0a456e3119ae6a1579303",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460+extended linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.164.0",
+          "edition": "standard",
+          "sha256": "2a257dbb1cc6cb7166935c79bcf0b02475bb69b4b4a48cd21fc19273ded74661",
+          "versionOutput": "hugo v0.164.0-ce2470e7012b5ab5fc4e10ebe4027e9f8d9e00dc linux/amd64 BuildDate=2026-07-06T16:39:30Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.3",
+          "edition": "extended",
+          "sha256": "147b9f6e95ef505c0546defaefb5a235dd2b085b51f61718cde53955b581e153",
+          "versionOutput": "hugo v0.163.3-4d22555aebf458d5d150500c9ac4bee5b24cf0d3+extended linux/amd64 BuildDate=2026-06-18T16:18:24Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.2",
+          "edition": "standard",
+          "sha256": "993e18954fb0f9222b1354ed7d421fbdd5cf6227d3d92e4aec6f7a8875673d33",
+          "versionOutput": "hugo v0.163.2-19a5cec0b9618163bb519487382e861d29edf383 linux/amd64 BuildDate=2026-06-15T14:55:00Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "extended",
+          "sha256": "55dd6aceb72b5fafaa260a22fbb99a8954f7f85f09068571b45422d1d2375d63",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd+extended linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "extended",
+          "sha256": "e69f77b18b29e8f7cb95bb54a46e35fef6f5965df9c6458e4c861e02d1da0662",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6+extended linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.170.0",
+          "edition": "standard",
+          "sha256": "ebe037fd9569fce4130e78d05289ccbda80c0383e10a237da5307ab6db46b2fe",
+          "versionOutput": "hugo v0.170.0-f7aa05f0f521611aa960b2da56e1870ea04f57b2 linux/amd64 BuildDate=2026-11-13T14:17:19Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.1",
+          "edition": "standard",
+          "sha256": "278cd1a3aab1bca4a2a151da4ac7c47514b64c8e7a887ddaf34efa0ada43c29b",
+          "versionOutput": "hugo v0.161.1-ea8f66a7ce988664dcc84c052fc96757042e2e4a linux/amd64 BuildDate=2026-04-29T13:56:01Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.0",
+          "edition": "extended",
+          "sha256": "7dfb51cb18f04f0fb113e5de7d13f9c715dfa4abeb07e718e9de69f36111ad60",
+          "versionOutput": "hugo v0.163.0-4a9485336a3ff2cea07ab88e2a17ec34d5baaa6e+extended linux/amd64 BuildDate=2026-06-08T14:13:03Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "extended",
+          "sha256": "8bfae845201cec7ce3e7df6009c972cbfe7c08ef7f54efe33b5380d746278dee",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4+extended linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "extended",
+          "sha256": "0a5480ff732be037081daae181cfd6015d8858513a24688ef075e3bbd02d7d06",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9+extended linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "extended",
+          "sha256": "5053b76d56f82330e706293886ca6b60a683c79acd742552600fa547fe009eb5",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8+extended linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.1",
+          "edition": "standard",
+          "sha256": "ea1a3f030d35007ee7803c852997753b4a64260d49cc8c2b5be0614b3a0aa1d0",
+          "versionOutput": "hugo v0.171.1-006b48155af45ba70892ba22d798eb547f18e113 linux/amd64 BuildDate=2026-12-05T14:58:05Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "extended",
+          "sha256": "21a319bdf2de567168ab378cb486571e88456ba0bba47211586f1aa2bdc2424b",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6+extended linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "extended",
+          "sha256": "ba2ee8029f0f561c4578089d17fc202fb0a71056fabddb9d829bd90672cf121c",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.4",
+          "edition": "standard",
+          "sha256": "7495cb5d5c260cf2d5e85037438011fa8494090ee943063cbadaa634666ffad6",
+          "versionOutput": "hugo v0.172.4-b4adbf220adc65d60aad30d633a4e1d5e525f4b2 linux/amd64 BuildDate=2026-12-18T14:37:21Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.3",
+          "edition": "standard",
+          "sha256": "d153d5d0425ae6a749682ada164f7eb5f098ee383960db82458c2f0c7c504295",
+          "versionOutput": "hugo v0.172.3-d01456ef2be475d6b4d8e23d76ae968609ce959a linux/amd64 BuildDate=2026-12-14T14:23:56Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.168.0",
+          "edition": "standard",
+          "sha256": "1aed1dacfde1ea503225c2b191979ded57af32c02aabce03fb480b754a9b0b75",
+          "versionOutput": "hugo v0.168.0-e27a6760c5547237f87d353aebe0580feadb20f4 linux/amd64 BuildDate=2026-10-13T16:42:50Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.158.0",
+          "edition": "standard",
+          "sha256": "870c55474f2b8b11ef303112b90c4e6e1be7d7ce140e31b8e12785fe88513e03",
+          "versionOutput": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63 linux/amd64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "extended",
+          "sha256": "2a1daf7663d88ec53325f7ebd6e0ad49ae74987b720e0e7fcd3c93a41f65070a",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d+extended linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.2",
+          "edition": "standard",
+          "sha256": "4db0b582dd8984dad90bc30bc12b6faf0a3c16d3bb854d114184c1c07df223f9",
+          "versionOutput": "hugo v0.171.2-42c26b4d674fb08f10b3d1758cf17bbc9af6a4ef linux/amd64 BuildDate=2026-12-07T16:44:55Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.1",
+          "edition": "standard",
+          "sha256": "7316a4682c949ff16e05b103204aed994f49e0758e23334a0d5cfdec0f49d7bb",
+          "versionOutput": "hugo v0.162.1-bba860e3eda3091efe8c6d1a96bc49a29ad2d5f6 linux/amd64 BuildDate=2026-05-28T17:40:44Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.0",
+          "edition": "standard",
+          "sha256": "39334a850fc339e5014e7c58c729cd0ea56c88d290b5bbe7961e86809b8d4dbc",
+          "versionOutput": "hugo v0.159.0-2ed7d193cfdfcf11808fb2a921a9429423b0ebe9 linux/amd64 BuildDate=2026-03-23T18:16:59Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.157.0",
+          "edition": "standard",
+          "sha256": "3ebfec340a98caed7e211fd6fc064f177b744f9d61e12b60830e2b24a8f0006a",
+          "versionOutput": "hugo v0.157.0-7747abbb316b03c8f353fd3be62d5011fa883ee6 linux/amd64 BuildDate=2026-02-25T16:38:33Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.169.0",
+          "edition": "standard",
+          "sha256": "82172c3c9bbc4e97a3bf58afdee0e0d3dab4f675f2f9b01256c255b4ef48fbd1",
+          "versionOutput": "hugo v0.169.0-1da10fc44701c566b1669cdb2d12638f155138bd linux/amd64 BuildDate=2026-10-27T14:52:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.159.2",
+          "edition": "standard",
+          "sha256": "530e48fbe2bb805282a6530f1dd9653e941c40b1b8457a7c559d06a15ff6f1c3",
+          "versionOutput": "hugo v0.159.2-5f4646acaad89e1166aac118e118b0d28013f460 linux/amd64 BuildDate=2026-04-01T12:59:20Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "extended",
+          "sha256": "899484b8d6b2681ddf0456f54706f950a79268339662dd0d7b46137a1718ee55",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad+extended linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.2",
+          "edition": "extended",
+          "sha256": "1f21050b205c8a0c369d53010b00e745371c0d27e458d3b758428aa7b4cb1a13",
+          "versionOutput": "hugo v0.163.2-19a5cec0b9618163bb519487382e861d29edf383+extended linux/amd64 BuildDate=2026-06-15T14:55:00Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.0",
+          "edition": "standard",
+          "sha256": "7cd2839541b1eca079635f8af1cb08fc1220c1988a8e46028d63e8d1e7d2a08d",
+          "versionOutput": "hugo v0.162.0-076dfe13d0f789e3d9586b192f8f7f3329c26990 linux/amd64 BuildDate=2026-05-26T13:53:44Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.1",
+          "edition": "extended",
+          "sha256": "41e6341dae184f8d35300f1ec73f661061eaac7595b8eb7fe6b4304bb8440403",
+          "versionOutput": "hugo v0.163.1-2a4fd58818ffdf45bbb2a97ab119bb4c46cd93f0+extended linux/amd64 BuildDate=2026-06-11T15:34:40Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.163.0",
+          "edition": "standard",
+          "sha256": "c0c3fa18dd8834e5d3e5a7ac56199012729cde6ea57a86149156a6cf453cf5d4",
+          "versionOutput": "hugo v0.163.0-4a9485336a3ff2cea07ab88e2a17ec34d5baaa6e linux/amd64 BuildDate=2026-06-08T14:13:03Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.165.0",
+          "edition": "standard",
+          "sha256": "d7cdba9fb6b7d89a56aa7f488cdb37676b54f5830da458b4e3be2015d9a3ff61",
+          "versionOutput": "hugo v0.165.0-76a5e1880ab46688155b02e99bab9be2a6134492 linux/amd64 BuildDate=2026-08-12T14:26:28Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.0",
+          "edition": "standard",
+          "sha256": "fbd88a72090fdcd89f9df0d2af5b023c70c6748adb127d443ba3249bfb444812",
+          "versionOutput": "hugo v0.172.0-86b371b00c938f08539384d15142eac4078b58c5 linux/amd64 BuildDate=2026-12-08T17:20:10Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.167.0",
+          "edition": "standard",
+          "sha256": "8f6ddd98ff4a21a27b86530eb2e40d305673c26f72b1d57734ef68505cd28f89",
+          "versionOutput": "hugo v0.167.0-3fff6fb5c267dacb26280c78dbe8c344054249c8 linux/amd64 BuildDate=2026-09-28T14:50:38Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.0",
+          "edition": "extended",
+          "sha256": "4c0764e431438114a8d36d02e68af12a9d8cff0b00053ef87177bddfd51be0e7",
+          "versionOutput": "hugo v0.162.0-076dfe13d0f789e3d9586b192f8f7f3329c26990+extended linux/amd64 BuildDate=2026-05-26T13:53:44Z VendorInfo=gohugoio"
         }
       ]
     }
