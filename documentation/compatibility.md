@@ -12,6 +12,8 @@ A declared minimum is the requirement recorded by a theme release. A tested mini
 
 <!-- compatibility:table -->
 
+Hugo v0.173.0 and v0.173.1 failed to build Ananke v2.10.0 through v2.12.1 in this audit. Those releases use language settings or template methods that Hugo removed. If you use one of these Ananke releases, choose a passing Hugo version from the table or update Ananke.
+
 ## How the testing works
 
 The runner in the [compatibility repository](https://github.com/gohugo-ananke/compatibility) discovers stable releases from GitHub, starting with Ananke v2.10.0. It archives each exact release commit and invokes each selected Hugo binary directly. Historical source files and release tags remain unchanged.

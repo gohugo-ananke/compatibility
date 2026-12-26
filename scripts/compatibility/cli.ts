@@ -376,6 +376,14 @@ if (!options["report-only"]) {
           configuration["resourceDir"] = path.join(run, "resources");
           configuration["module"] = { imports: [] };
           if (fixture === "baseline" && compareVersions(hugo.tag, "v0.128.0") === 0) configuration["paginate"] = 2;
+          if (fixture === "baseline" && compareVersions(hugo.tag, "v0.158.0") >= 0) {
+            const languages = configuration["languages"] as Record<string, { languageName?: string; label?: string }>;
+            for (const language of Object.values(languages)) {
+              if (language.languageName === undefined) continue;
+              language.label = language.languageName;
+              delete language.languageName;
+            }
+          }
           await writeFile(configPath, TOML.stringify(configuration));
           await mkdir(path.join(run, "tmp"));
           const args = ["--source", site, "--destination", path.join(run, "public"), "--themesDir", themeDirectory,
