@@ -1,14 +1,674 @@
 {
   "schemaVersion": 1,
   "snapshot": {
-    "discoveredAt": "2026-12-22T10:49:27.383Z",
-    "latestStableHugo": "v0.172.4",
+    "discoveredAt": "2026-12-26T08:02:57.239Z",
+    "latestStableHugo": "v0.173.1",
     "platform": "linux/amd64",
     "profiles": [
       "baseline",
       "historical-example"
     ],
     "releases": [
+      {
+        "tag": "v2.27.0",
+        "commit": "22dce1e701238138907474548630f3d3a0146cb1",
+        "releasedAt": "2026-12-26T04:33:26Z",
+        "declaredHugoMinimum": "0.160.0",
+        "requirements": [
+          "config/_default/module.toml@22dce1e701238138907474548630f3d3a0146cb1",
+          "theme.toml@22dce1e701238138907474548630f3d3a0146cb1",
+          "go.mod@22dce1e701238138907474548630f3d3a0146cb1",
+          "https://github.com/gohugo-ananke/ananke/releases/tag/v2.27.0"
+        ],
+        "extendedDeclared": null,
+        "historicalExample": false,
+        "shippedFixture": true,
+        "outcomes": [
+          {
+            "edition": "standard",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.160.0",
+                "maximum": "v0.162.1",
+                "latestTested": false
+              },
+              {
+                "minimum": "v0.171.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.160.0",
+            "testedHugoMaximum": "v0.173.1",
+            "counts": {
+              "PASS": 16,
+              "PASS_WITH_WARNINGS": 0,
+              "FAIL": 0,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 0,
+              "NOT_TESTED": 107
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "NOT_TESTED",
+              "v0.158.0": "NOT_TESTED",
+              "v0.159.0": "NOT_TESTED",
+              "v0.159.1": "NOT_TESTED",
+              "v0.159.2": "NOT_TESTED",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS",
+              "v0.161.1": "PASS",
+              "v0.162.0": "PASS",
+              "v0.162.1": "PASS",
+              "v0.163.0": "NOT_TESTED",
+              "v0.163.1": "NOT_TESTED",
+              "v0.163.2": "NOT_TESTED",
+              "v0.163.3": "NOT_TESTED",
+              "v0.164.0": "NOT_TESTED",
+              "v0.165.0": "NOT_TESTED",
+              "v0.166.0": "NOT_TESTED",
+              "v0.167.0": "NOT_TESTED",
+              "v0.168.0": "NOT_TESTED",
+              "v0.169.0": "NOT_TESTED",
+              "v0.170.0": "NOT_TESTED",
+              "v0.170.1": "NOT_TESTED",
+              "v0.171.0": "PASS",
+              "v0.171.1": "PASS",
+              "v0.171.2": "PASS",
+              "v0.172.0": "PASS",
+              "v0.172.1": "PASS",
+              "v0.172.2": "PASS",
+              "v0.172.3": "PASS",
+              "v0.172.4": "PASS",
+              "v0.173.0": "PASS",
+              "v0.173.1": "PASS"
+            },
+            "evidence": {
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.160.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.160.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.161.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.161.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.162.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.162.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.2": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.2": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.3": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.4": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
+            }
+          },
+          {
+            "edition": "extended",
+            "compatibilityIntervals": [],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": null,
+            "testedHugoMaximum": null,
+            "counts": {
+              "PASS": 0,
+              "PASS_WITH_WARNINGS": 0,
+              "FAIL": 0,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 2,
+              "NOT_TESTED": 121
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "NOT_TESTED",
+              "v0.158.0": "NOT_TESTED",
+              "v0.159.0": "NOT_TESTED",
+              "v0.159.1": "NOT_TESTED",
+              "v0.159.2": "NOT_TESTED",
+              "v0.160.0": "NOT_TESTED",
+              "v0.160.1": "NOT_TESTED",
+              "v0.161.0": "NOT_TESTED",
+              "v0.161.1": "NOT_TESTED",
+              "v0.162.0": "NOT_TESTED",
+              "v0.162.1": "NOT_TESTED",
+              "v0.163.0": "NOT_TESTED",
+              "v0.163.1": "NOT_TESTED",
+              "v0.163.2": "NOT_TESTED",
+              "v0.163.3": "NOT_TESTED",
+              "v0.164.0": "NOT_TESTED",
+              "v0.165.0": "NOT_TESTED",
+              "v0.166.0": "NOT_TESTED",
+              "v0.167.0": "NOT_TESTED",
+              "v0.168.0": "NOT_TESTED",
+              "v0.169.0": "NOT_TESTED",
+              "v0.170.0": "NOT_TESTED",
+              "v0.170.1": "NOT_TESTED",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
+            },
+            "evidence": {
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "v2.26.0",
+        "commit": "795cd3e3f666ad294b5208bd019f15833512b8c9",
+        "releasedAt": "2026-12-26T01:31:04Z",
+        "declaredHugoMinimum": "0.160.0",
+        "requirements": [
+          "config/_default/module.toml@795cd3e3f666ad294b5208bd019f15833512b8c9",
+          "theme.toml@795cd3e3f666ad294b5208bd019f15833512b8c9",
+          "go.mod@795cd3e3f666ad294b5208bd019f15833512b8c9",
+          "https://github.com/gohugo-ananke/ananke/releases/tag/v2.26.0"
+        ],
+        "extendedDeclared": null,
+        "historicalExample": false,
+        "shippedFixture": true,
+        "outcomes": [
+          {
+            "edition": "standard",
+            "compatibilityIntervals": [
+              {
+                "minimum": "v0.160.0",
+                "maximum": "v0.162.1",
+                "latestTested": false
+              },
+              {
+                "minimum": "v0.171.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
+              }
+            ],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": "v0.160.0",
+            "testedHugoMaximum": "v0.173.1",
+            "counts": {
+              "PASS": 16,
+              "PASS_WITH_WARNINGS": 0,
+              "FAIL": 0,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 0,
+              "NOT_TESTED": 107
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "NOT_TESTED",
+              "v0.158.0": "NOT_TESTED",
+              "v0.159.0": "NOT_TESTED",
+              "v0.159.1": "NOT_TESTED",
+              "v0.159.2": "NOT_TESTED",
+              "v0.160.0": "PASS",
+              "v0.160.1": "PASS",
+              "v0.161.0": "PASS",
+              "v0.161.1": "PASS",
+              "v0.162.0": "PASS",
+              "v0.162.1": "PASS",
+              "v0.163.0": "NOT_TESTED",
+              "v0.163.1": "NOT_TESTED",
+              "v0.163.2": "NOT_TESTED",
+              "v0.163.3": "NOT_TESTED",
+              "v0.164.0": "NOT_TESTED",
+              "v0.165.0": "NOT_TESTED",
+              "v0.166.0": "NOT_TESTED",
+              "v0.167.0": "NOT_TESTED",
+              "v0.168.0": "NOT_TESTED",
+              "v0.169.0": "NOT_TESTED",
+              "v0.170.0": "NOT_TESTED",
+              "v0.170.1": "NOT_TESTED",
+              "v0.171.0": "PASS",
+              "v0.171.1": "PASS",
+              "v0.171.2": "PASS",
+              "v0.172.0": "PASS",
+              "v0.172.1": "PASS",
+              "v0.172.2": "PASS",
+              "v0.172.3": "PASS",
+              "v0.172.4": "PASS",
+              "v0.173.0": "PASS",
+              "v0.173.1": "PASS"
+            },
+            "evidence": {
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.160.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.160.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.161.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.161.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.162.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.162.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.171.2": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.2": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.3": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.172.4": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
+            }
+          },
+          {
+            "edition": "extended",
+            "compatibilityIntervals": [],
+            "maximumIsConfirmed": false,
+            "testedHugoMinimum": null,
+            "testedHugoMaximum": null,
+            "counts": {
+              "PASS": 0,
+              "PASS_WITH_WARNINGS": 0,
+              "FAIL": 0,
+              "INFRA_ERROR": 0,
+              "NOT_APPLICABLE": 2,
+              "NOT_TESTED": 121
+            },
+            "versions": {
+              "v0.128.0": "NOT_TESTED",
+              "v0.128.1": "NOT_TESTED",
+              "v0.128.2": "NOT_TESTED",
+              "v0.129.0": "NOT_TESTED",
+              "v0.130.0": "NOT_TESTED",
+              "v0.131.0": "NOT_TESTED",
+              "v0.132.0": "NOT_TESTED",
+              "v0.132.1": "NOT_TESTED",
+              "v0.132.2": "NOT_TESTED",
+              "v0.133.0": "NOT_TESTED",
+              "v0.133.1": "NOT_TESTED",
+              "v0.134.0": "NOT_TESTED",
+              "v0.134.1": "NOT_TESTED",
+              "v0.134.2": "NOT_TESTED",
+              "v0.134.3": "NOT_TESTED",
+              "v0.135.0": "NOT_TESTED",
+              "v0.136.0": "NOT_TESTED",
+              "v0.136.1": "NOT_TESTED",
+              "v0.136.2": "NOT_TESTED",
+              "v0.136.3": "NOT_TESTED",
+              "v0.136.4": "NOT_TESTED",
+              "v0.136.5": "NOT_TESTED",
+              "v0.137.0": "NOT_TESTED",
+              "v0.137.1": "NOT_TESTED",
+              "v0.138.0": "NOT_TESTED",
+              "v0.139.0": "NOT_TESTED",
+              "v0.139.1": "NOT_TESTED",
+              "v0.139.2": "NOT_TESTED",
+              "v0.139.3": "NOT_TESTED",
+              "v0.139.4": "NOT_TESTED",
+              "v0.139.5": "NOT_TESTED",
+              "v0.140.0": "NOT_TESTED",
+              "v0.140.1": "NOT_TESTED",
+              "v0.140.2": "NOT_TESTED",
+              "v0.141.0": "NOT_TESTED",
+              "v0.142.0": "NOT_TESTED",
+              "v0.143.0": "NOT_TESTED",
+              "v0.143.1": "NOT_TESTED",
+              "v0.144.0": "NOT_TESTED",
+              "v0.144.1": "NOT_TESTED",
+              "v0.144.2": "NOT_TESTED",
+              "v0.145.0": "NOT_TESTED",
+              "v0.146.0": "NOT_TESTED",
+              "v0.146.1": "NOT_TESTED",
+              "v0.146.2": "NOT_TESTED",
+              "v0.146.3": "NOT_TESTED",
+              "v0.146.4": "NOT_TESTED",
+              "v0.146.5": "NOT_TESTED",
+              "v0.146.6": "NOT_TESTED",
+              "v0.146.7": "NOT_TESTED",
+              "v0.147.0": "NOT_TESTED",
+              "v0.147.1": "NOT_TESTED",
+              "v0.147.2": "NOT_TESTED",
+              "v0.147.3": "NOT_TESTED",
+              "v0.147.4": "NOT_TESTED",
+              "v0.147.5": "NOT_TESTED",
+              "v0.147.6": "NOT_TESTED",
+              "v0.147.7": "NOT_TESTED",
+              "v0.147.8": "NOT_TESTED",
+              "v0.147.9": "NOT_TESTED",
+              "v0.148.0": "NOT_TESTED",
+              "v0.148.1": "NOT_TESTED",
+              "v0.148.2": "NOT_TESTED",
+              "v0.149.0": "NOT_TESTED",
+              "v0.149.1": "NOT_TESTED",
+              "v0.150.0": "NOT_TESTED",
+              "v0.150.1": "NOT_TESTED",
+              "v0.151.0": "NOT_TESTED",
+              "v0.151.1": "NOT_TESTED",
+              "v0.151.2": "NOT_TESTED",
+              "v0.152.0": "NOT_TESTED",
+              "v0.152.1": "NOT_TESTED",
+              "v0.152.2": "NOT_TESTED",
+              "v0.153.0": "NOT_TESTED",
+              "v0.153.1": "NOT_TESTED",
+              "v0.153.2": "NOT_TESTED",
+              "v0.153.3": "NOT_TESTED",
+              "v0.153.4": "NOT_TESTED",
+              "v0.153.5": "NOT_TESTED",
+              "v0.154.0": "NOT_TESTED",
+              "v0.154.1": "NOT_TESTED",
+              "v0.154.2": "NOT_TESTED",
+              "v0.154.3": "NOT_TESTED",
+              "v0.154.4": "NOT_TESTED",
+              "v0.154.5": "NOT_TESTED",
+              "v0.155.0": "NOT_TESTED",
+              "v0.155.1": "NOT_TESTED",
+              "v0.155.2": "NOT_TESTED",
+              "v0.155.3": "NOT_TESTED",
+              "v0.156.0": "NOT_TESTED",
+              "v0.157.0": "NOT_TESTED",
+              "v0.158.0": "NOT_TESTED",
+              "v0.159.0": "NOT_TESTED",
+              "v0.159.1": "NOT_TESTED",
+              "v0.159.2": "NOT_TESTED",
+              "v0.160.0": "NOT_TESTED",
+              "v0.160.1": "NOT_TESTED",
+              "v0.161.0": "NOT_TESTED",
+              "v0.161.1": "NOT_TESTED",
+              "v0.162.0": "NOT_TESTED",
+              "v0.162.1": "NOT_TESTED",
+              "v0.163.0": "NOT_TESTED",
+              "v0.163.1": "NOT_TESTED",
+              "v0.163.2": "NOT_TESTED",
+              "v0.163.3": "NOT_TESTED",
+              "v0.164.0": "NOT_TESTED",
+              "v0.165.0": "NOT_TESTED",
+              "v0.166.0": "NOT_TESTED",
+              "v0.167.0": "NOT_TESTED",
+              "v0.168.0": "NOT_TESTED",
+              "v0.169.0": "NOT_TESTED",
+              "v0.170.0": "NOT_TESTED",
+              "v0.170.1": "NOT_TESTED",
+              "v0.171.0": "NOT_TESTED",
+              "v0.171.1": "NOT_TESTED",
+              "v0.171.2": "NOT_TESTED",
+              "v0.172.0": "NOT_TESTED",
+              "v0.172.1": "NOT_TESTED",
+              "v0.172.2": "NOT_TESTED",
+              "v0.172.3": "NOT_TESTED",
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
+            },
+            "evidence": {
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
+            }
+          }
+        ]
+      },
       {
         "tag": "v2.25.0",
         "commit": "bb7b8ec7c3c6e7cf334337a9551278d15e6c2b44",
@@ -29,15 +689,15 @@
             "compatibilityIntervals": [
               {
                 "minimum": "v0.158.0",
-                "maximum": "v0.172.4",
+                "maximum": "v0.173.1",
                 "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.172.4",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
-              "PASS": 2,
+              "PASS": 4,
               "PASS_WITH_WARNINGS": 28,
               "FAIL": 1,
               "INFRA_ERROR": 0,
@@ -165,7 +825,9 @@
               "v0.172.1": "PASS_WITH_WARNINGS",
               "v0.172.2": "PASS_WITH_WARNINGS",
               "v0.172.3": "PASS_WITH_WARNINGS",
-              "v0.172.4": "PASS_WITH_WARNINGS"
+              "v0.172.4": "PASS_WITH_WARNINGS",
+              "v0.173.0": "PASS",
+              "v0.173.1": "PASS"
             },
             "evidence": {
               "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -198,7 +860,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -218,7 +882,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 1,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 10,
+              "NOT_APPLICABLE": 12,
               "NOT_TESTED": 90
             },
             "versions": {
@@ -342,7 +1006,9 @@
               "v0.172.1": "NOT_APPLICABLE",
               "v0.172.2": "NOT_APPLICABLE",
               "v0.172.3": "NOT_APPLICABLE",
-              "v0.172.4": "NOT_APPLICABLE"
+              "v0.172.4": "NOT_APPLICABLE",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -375,7 +1041,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -400,15 +1068,15 @@
             "compatibilityIntervals": [
               {
                 "minimum": "v0.158.0",
-                "maximum": "v0.172.4",
+                "maximum": "v0.173.1",
                 "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.172.4",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
-              "PASS": 2,
+              "PASS": 4,
               "PASS_WITH_WARNINGS": 28,
               "FAIL": 1,
               "INFRA_ERROR": 0,
@@ -536,7 +1204,9 @@
               "v0.172.1": "PASS_WITH_WARNINGS",
               "v0.172.2": "PASS_WITH_WARNINGS",
               "v0.172.3": "PASS_WITH_WARNINGS",
-              "v0.172.4": "PASS_WITH_WARNINGS"
+              "v0.172.4": "PASS_WITH_WARNINGS",
+              "v0.173.0": "PASS",
+              "v0.173.1": "PASS"
             },
             "evidence": {
               "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -569,7 +1239,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -589,7 +1261,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 1,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 10,
+              "NOT_APPLICABLE": 12,
               "NOT_TESTED": 90
             },
             "versions": {
@@ -713,7 +1385,9 @@
               "v0.172.1": "NOT_APPLICABLE",
               "v0.172.2": "NOT_APPLICABLE",
               "v0.172.3": "NOT_APPLICABLE",
-              "v0.172.4": "NOT_APPLICABLE"
+              "v0.172.4": "NOT_APPLICABLE",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.159.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -746,7 +1420,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -771,15 +1447,15 @@
             "compatibilityIntervals": [
               {
                 "minimum": "v0.158.0",
-                "maximum": "v0.172.4",
+                "maximum": "v0.173.1",
                 "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.172.4",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
-              "PASS": 2,
+              "PASS": 4,
               "PASS_WITH_WARNINGS": 28,
               "FAIL": 1,
               "INFRA_ERROR": 0,
@@ -907,7 +1583,9 @@
               "v0.172.1": "PASS_WITH_WARNINGS",
               "v0.172.2": "PASS_WITH_WARNINGS",
               "v0.172.3": "PASS_WITH_WARNINGS",
-              "v0.172.4": "PASS_WITH_WARNINGS"
+              "v0.172.4": "PASS_WITH_WARNINGS",
+              "v0.173.0": "PASS",
+              "v0.173.1": "PASS"
             },
             "evidence": {
               "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -940,7 +1618,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -960,7 +1640,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 1,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 10,
+              "NOT_APPLICABLE": 12,
               "NOT_TESTED": 90
             },
             "versions": {
@@ -1084,7 +1764,9 @@
               "v0.172.1": "NOT_APPLICABLE",
               "v0.172.2": "NOT_APPLICABLE",
               "v0.172.3": "NOT_APPLICABLE",
-              "v0.172.4": "NOT_APPLICABLE"
+              "v0.172.4": "NOT_APPLICABLE",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.157.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
@@ -1117,7 +1799,9 @@
               "v0.172.0": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.1": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
               "v0.172.2": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
-              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146"
+              "v0.172.3": "e757e4259854f22323a183fde92f08907c868e36843323de214c103f62347146",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -1154,14 +1838,19 @@
                 "minimum": "v0.168.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 7,
+              "PASS_WITH_WARNINGS": 9,
               "FAIL": 1,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 0,
@@ -1288,7 +1977,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.157.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
@@ -1300,7 +1991,9 @@
               "v0.168.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.169.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.170.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
-              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5"
+              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -1330,7 +2023,7 @@
               "PASS_WITH_WARNINGS": 5,
               "FAIL": 1,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 2,
+              "NOT_APPLICABLE": 4,
               "NOT_TESTED": 111
             },
             "versions": {
@@ -1454,7 +2147,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.157.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
@@ -1466,7 +2161,9 @@
               "v0.168.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.169.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.170.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
-              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5"
+              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -1493,14 +2190,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -1627,7 +2329,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -1742,7 +2446,9 @@
               "v0.168.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.169.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.170.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
-              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5"
+              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -1762,7 +2468,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -1886,7 +2592,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2001,7 +2709,9 @@
               "v0.168.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.169.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
               "v0.170.0": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
-              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5"
+              "v0.170.1": "6cf4c94ee694553a5979203d3af93b3c8a0582ccf523414efd0e2c82320dcfe5",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -2028,14 +2738,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -2162,7 +2877,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2277,7 +2994,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -2297,7 +3016,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -2421,7 +3140,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2536,7 +3257,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -2563,14 +3286,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -2697,7 +3425,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -2812,7 +3542,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -2832,7 +3564,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -2956,7 +3688,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3071,7 +3805,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -3098,14 +3834,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -3232,7 +3973,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3347,7 +4090,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -3367,7 +4112,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -3491,7 +4236,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3606,7 +4353,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -3633,14 +4382,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -3767,7 +4521,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -3882,7 +4638,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -3902,7 +4660,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -4026,7 +4784,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4141,7 +4901,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -4168,14 +4930,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -4302,7 +5069,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4417,7 +5186,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -4437,7 +5208,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -4561,7 +5332,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4676,7 +5449,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -4703,14 +5478,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -4837,7 +5617,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -4952,7 +5734,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -4972,7 +5756,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -5096,7 +5880,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5211,7 +5997,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -5238,14 +6026,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -5372,7 +6165,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5487,7 +6282,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -5507,7 +6304,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -5631,7 +6428,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -5746,7 +6545,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -5773,14 +6574,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -5907,7 +6713,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6022,7 +6830,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -6042,7 +6852,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -6166,7 +6976,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6281,7 +7093,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -6308,14 +7122,19 @@
                 "minimum": "v0.158.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.158.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 2,
-              "PASS_WITH_WARNINGS": 20,
+              "PASS_WITH_WARNINGS": 22,
               "FAIL": 90,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -6442,7 +7261,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6557,7 +7378,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -6577,7 +7400,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -6701,7 +7524,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -6816,7 +7641,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -6843,14 +7670,19 @@
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.170.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 0,
-              "PASS_WITH_WARNINGS": 2,
+              "PASS_WITH_WARNINGS": 4,
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -6977,7 +7809,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7092,7 +7926,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -7112,7 +7948,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -7236,7 +8072,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7351,7 +8189,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -7378,14 +8218,19 @@
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.170.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 0,
-              "PASS_WITH_WARNINGS": 2,
+              "PASS_WITH_WARNINGS": 4,
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -7512,7 +8357,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7627,7 +8474,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -7647,7 +8496,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -7771,7 +8620,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -7886,7 +8737,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -7913,14 +8766,19 @@
                 "minimum": "v0.170.0",
                 "maximum": "v0.170.1",
                 "latestTested": false
+              },
+              {
+                "minimum": "v0.173.0",
+                "maximum": "v0.173.1",
+                "latestTested": true
               }
             ],
             "maximumIsConfirmed": false,
             "testedHugoMinimum": "v0.170.0",
-            "testedHugoMaximum": "v0.170.1",
+            "testedHugoMaximum": "v0.173.1",
             "counts": {
               "PASS": 0,
-              "PASS_WITH_WARNINGS": 2,
+              "PASS_WITH_WARNINGS": 4,
               "FAIL": 110,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
@@ -8047,7 +8905,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "PASS_WITH_WARNINGS",
+              "v0.173.1": "PASS_WITH_WARNINGS"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8162,7 +9022,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -8182,7 +9044,7 @@
               "PASS_WITH_WARNINGS": 18,
               "FAIL": 90,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -8306,7 +9168,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8421,7 +9285,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -8455,7 +9321,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 2,
-              "FAIL": 110,
+              "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -8581,7 +9447,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8696,7 +9564,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -8721,7 +9591,7 @@
               "PASS_WITH_WARNINGS": 14,
               "FAIL": 0,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -8845,7 +9715,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -8960,7 +9832,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -8994,7 +9868,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 2,
-              "FAIL": 110,
+              "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -9120,7 +9994,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9235,7 +10111,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -9260,7 +10138,7 @@
               "PASS_WITH_WARNINGS": 14,
               "FAIL": 0,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -9384,7 +10262,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9499,7 +10379,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -9533,7 +10415,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 2,
-              "FAIL": 110,
+              "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -9659,7 +10541,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -9774,7 +10658,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -9799,7 +10685,7 @@
               "PASS_WITH_WARNINGS": 14,
               "FAIL": 0,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -9923,7 +10809,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -10038,7 +10926,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -10072,7 +10962,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 2,
-              "FAIL": 110,
+              "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -10198,7 +11088,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -10313,7 +11205,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -10338,7 +11232,7 @@
               "PASS_WITH_WARNINGS": 14,
               "FAIL": 0,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -10462,7 +11356,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -10577,7 +11473,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -10611,7 +11509,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 2,
-              "FAIL": 110,
+              "FAIL": 112,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -10737,7 +11635,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -10852,7 +11752,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -10877,7 +11779,7 @@
               "PASS_WITH_WARNINGS": 14,
               "FAIL": 0,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -11001,7 +11903,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -11116,7 +12020,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -11144,7 +12050,7 @@
             "counts": {
               "PASS": 0,
               "PASS_WITH_WARNINGS": 0,
-              "FAIL": 112,
+              "FAIL": 114,
               "INFRA_ERROR": 0,
               "NOT_APPLICABLE": 1,
               "NOT_TESTED": 8
@@ -11270,7 +12176,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "FAIL",
+              "v0.173.1": "FAIL"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -11385,7 +12293,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           },
           {
@@ -11405,7 +12315,7 @@
               "PASS_WITH_WARNINGS": 12,
               "FAIL": 94,
               "INFRA_ERROR": 0,
-              "NOT_APPLICABLE": 3,
+              "NOT_APPLICABLE": 5,
               "NOT_TESTED": 8
             },
             "versions": {
@@ -11529,7 +12439,9 @@
               "v0.172.1": "NOT_TESTED",
               "v0.172.2": "NOT_TESTED",
               "v0.172.3": "NOT_TESTED",
-              "v0.172.4": "NOT_TESTED"
+              "v0.172.4": "NOT_TESTED",
+              "v0.173.0": "NOT_APPLICABLE",
+              "v0.173.1": "NOT_APPLICABLE"
             },
             "evidence": {
               "v0.128.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
@@ -11644,7 +12556,9 @@
               "v0.168.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.169.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
               "v0.170.0": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
-              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b"
+              "v0.170.1": "ae78fde55d5b831482a6ab8e304538811119f98e59098b6084ac6a2a36d21e2b",
+              "v0.173.0": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+              "v0.173.1": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059"
             }
           }
         ]
@@ -14245,6 +15159,154 @@
           "edition": "extended",
           "sha256": "4c0764e431438114a8d36d02e68af12a9d8cff0b00053ef87177bddfd51be0e7",
           "versionOutput": "hugo v0.162.0-076dfe13d0f789e3d9586b192f8f7f3329c26990+extended linux/amd64 BuildDate=2026-05-26T13:53:44Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "7497dc55ee846370cf71667672df763e3fa60223635bc707e292081c52228375": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-26T08:02:55.364Z",
+      "completedAt": "2026-12-26T08:02:56.703Z",
+      "runnerRevision": "7a7e93a1497b7a826554d905fb81781740a0932544b7b1b13eaca7a163719c48",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "7497dc55ee846370cf71667672df763e3fa60223635bc707e292081c52228375",
+      "resultCount": 200,
+      "counts": {
+        "PASS": 10,
+        "PASS_WITH_WARNINGS": 28,
+        "FAIL": 22,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 140,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.1",
+      "binaries": [
+        {
+          "hugo": "v0.173.0",
+          "edition": "standard",
+          "sha256": "9b326750ecea1f0f1e90c72d2f1c3e975746327bdb2d080d81a960e96aae7a9e",
+          "versionOutput": "hugo v0.173.0-25edd77351ed79b7d1d576d192f449f2f7d6bd59 linux/amd64 BuildDate=2026-12-22T15:10:27Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.173.1",
+          "edition": "standard",
+          "sha256": "d4523db9ab1b1f0301854e4a022ec65cd12cc32574c86c5f6fe0b05ae4526ea7",
+          "versionOutput": "hugo v0.173.1-854946429e619704f4af9292bdd5557e05ee7c60 linux/amd64 BuildDate=2026-12-24T13:04:30Z VendorInfo=gohugoio"
+        }
+      ]
+    },
+    "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059": {
+      "origin": "compatibility-runner",
+      "startedAt": "2026-12-26T08:02:55.364Z",
+      "completedAt": "2026-12-26T08:02:59.680Z",
+      "runnerRevision": "7a7e93a1497b7a826554d905fb81781740a0932544b7b1b13eaca7a163719c48",
+      "fixtureRevision": "0a86f24f0da2ce8d4ad8564fc2fe1375285d18e804ccdf0e0f5c0416f5283fb2",
+      "detailsSha256": "3c4676391a0e13fca2ddf10843e48827b92a143e5ea123c74ecdd41c1baa3059",
+      "resultCount": 256,
+      "counts": {
+        "PASS": 38,
+        "PASS_WITH_WARNINGS": 28,
+        "FAIL": 22,
+        "INFRA_ERROR": 0,
+        "NOT_APPLICABLE": 168,
+        "NOT_TESTED": 0
+      },
+      "node": "v26.15.1",
+      "binaries": [
+        {
+          "hugo": "v0.173.0",
+          "edition": "standard",
+          "sha256": "9b326750ecea1f0f1e90c72d2f1c3e975746327bdb2d080d81a960e96aae7a9e",
+          "versionOutput": "hugo v0.173.0-25edd77351ed79b7d1d576d192f449f2f7d6bd59 linux/amd64 BuildDate=2026-12-22T15:10:27Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.1",
+          "edition": "standard",
+          "sha256": "b19f3b59957edfb2b873c5acfba5f2cf3de0d013357459be36a9049ded2e2022",
+          "versionOutput": "hugo v0.172.1-77f0acdca6d0c446357e00272b8ab1c89b5e1e09 linux/amd64 BuildDate=2026-12-11T15:33:54Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.173.1",
+          "edition": "standard",
+          "sha256": "d4523db9ab1b1f0301854e4a022ec65cd12cc32574c86c5f6fe0b05ae4526ea7",
+          "versionOutput": "hugo v0.173.1-854946429e619704f4af9292bdd5557e05ee7c60 linux/amd64 BuildDate=2026-12-24T13:04:30Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.0",
+          "edition": "standard",
+          "sha256": "fbd88a72090fdcd89f9df0d2af5b023c70c6748adb127d443ba3249bfb444812",
+          "versionOutput": "hugo v0.172.0-86b371b00c938f08539384d15142eac4078b58c5 linux/amd64 BuildDate=2026-12-08T17:20:10Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.0",
+          "edition": "standard",
+          "sha256": "d4ba43b5aee52a24e0282a0ae78eadce076ac3d284b52bd28a436949c5b447ea",
+          "versionOutput": "hugo v0.161.0-98d396c16a07b51df06e7673d817a3880da6218d linux/amd64 BuildDate=2026-04-28T11:46:32Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.2",
+          "edition": "standard",
+          "sha256": "56fb9538da385cb488aca1bce2e0fb18a8f501a33de9789cf97fbe8c866b20ca",
+          "versionOutput": "hugo v0.172.2-59a415c0330e00599ad45e4a4ae84a170a651a41 linux/amd64 BuildDate=2026-12-12T16:23:51Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.0",
+          "edition": "standard",
+          "sha256": "8969a3844019f6d322ec468758ade6effff45426c426dff3e14a945e92bed76f",
+          "versionOutput": "hugo v0.160.0-652fc5acddf94e0501f778e196a8b630566b39ad linux/amd64 BuildDate=2026-04-04T13:32:34Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.0",
+          "edition": "standard",
+          "sha256": "7cd2839541b1eca079635f8af1cb08fc1220c1988a8e46028d63e8d1e7d2a08d",
+          "versionOutput": "hugo v0.162.0-076dfe13d0f789e3d9586b192f8f7f3329c26990 linux/amd64 BuildDate=2026-05-26T13:53:44Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.160.1",
+          "edition": "standard",
+          "sha256": "38b179a7101c695944d14b8021e5497a4c2491cf6a3fa16f383c46f1fc926d48",
+          "versionOutput": "hugo v0.160.1-d6bc8165e62b29d7d70ede01ed01d0f88de327e6 linux/amd64 BuildDate=2026-04-08T14:02:42Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.2",
+          "edition": "standard",
+          "sha256": "4db0b582dd8984dad90bc30bc12b6faf0a3c16d3bb854d114184c1c07df223f9",
+          "versionOutput": "hugo v0.171.2-42c26b4d674fb08f10b3d1758cf17bbc9af6a4ef linux/amd64 BuildDate=2026-12-07T16:44:55Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.3",
+          "edition": "standard",
+          "sha256": "d153d5d0425ae6a749682ada164f7eb5f098ee383960db82458c2f0c7c504295",
+          "versionOutput": "hugo v0.172.3-d01456ef2be475d6b4d8e23d76ae968609ce959a linux/amd64 BuildDate=2026-12-14T14:23:56Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.172.4",
+          "edition": "standard",
+          "sha256": "7495cb5d5c260cf2d5e85037438011fa8494090ee943063cbadaa634666ffad6",
+          "versionOutput": "hugo v0.172.4-b4adbf220adc65d60aad30d633a4e1d5e525f4b2 linux/amd64 BuildDate=2026-12-18T14:37:21Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.1",
+          "edition": "standard",
+          "sha256": "ea1a3f030d35007ee7803c852997753b4a64260d49cc8c2b5be0614b3a0aa1d0",
+          "versionOutput": "hugo v0.171.1-006b48155af45ba70892ba22d798eb547f18e113 linux/amd64 BuildDate=2026-12-05T14:58:05Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.171.0",
+          "edition": "standard",
+          "sha256": "1694133dfe01d7ad95aceec0d86d6da77b14725692097bdcf48c2a6579a085a8",
+          "versionOutput": "hugo v0.171.0-e665d9eef946c8e6cd67356efff6013a3bb750b7 linux/amd64 BuildDate=2026-11-30T14:21:35Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.162.1",
+          "edition": "standard",
+          "sha256": "7316a4682c949ff16e05b103204aed994f49e0758e23334a0d5cfdec0f49d7bb",
+          "versionOutput": "hugo v0.162.1-bba860e3eda3091efe8c6d1a96bc49a29ad2d5f6 linux/amd64 BuildDate=2026-05-28T17:40:44Z VendorInfo=gohugoio"
+        },
+        {
+          "hugo": "v0.161.1",
+          "edition": "standard",
+          "sha256": "278cd1a3aab1bca4a2a151da4ac7c47514b64c8e7a887ddaf34efa0ada43c29b",
+          "versionOutput": "hugo v0.161.1-ea8f66a7ce988664dcc84c052fc96757042e2e4a linux/amd64 BuildDate=2026-04-29T13:56:01Z VendorInfo=gohugoio"
         }
       ]
     }
